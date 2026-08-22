@@ -7,7 +7,7 @@ namespace Asamaritan\Cookie;
 class Cookie
 {
     private string $name;
-    private mixed $value = "";
+    private string $value = "";
     private int $expiry_date;
     private string $path = "/";
     private string $domain = "";
