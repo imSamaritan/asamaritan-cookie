@@ -20,7 +20,7 @@ class Cookie
         return $this;
     }
 
-    public function value(mixed $value)
+    public function value(string $value)
     {
         $this->value = $value;
         return $this;
